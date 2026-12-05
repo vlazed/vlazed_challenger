@@ -11,7 +11,7 @@ VertexLitGeneric
 	//$envmaplightscale			1.0
 	$normalmapalphaenvmapmask	1
 
-	$softwareskin	1
+	
 	$phong 1
 	$phongexponenttexture		"models/vlazed/challenger/wei_zhang/Std_Skin_Arm_Sweat_phongexp"
 	$phongexponentfactor		32.0

@@ -5,7 +5,7 @@ VertexLitGeneric
 	$envmaplightscale			1.0
 	$nocull	1
 
-	$softwareskin	1
+	
 	//$basemapalphaphongmask 1
 	$phong 1
 	$phongexponenttexture		"models/vlazed/challenger/wei_zhang/hair_phongexp"
